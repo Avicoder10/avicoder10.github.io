@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Avi Maurya — Computer Science Engineering student focused on cybersecurity, ethical hacking, SOC analysis, Linux, networking and Python.">
+  <meta name="author" content="Avi Maurya">
+  <meta name="theme-color" content="#07111f">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Avi Maurya",
+      "description": "Computer Science and Engineering student interested in cybersecurity, ethical hacking, SOC analysis, Linux, networking and Python.",
+      "sameAs": [
+        "https://www.linkedin.com/in/avi-maurya-82358a391/",
+        "https://github.com/Avicoder10"
+      ]
+    }
+  }
+  </script>
+  <title>Avi Maurya | Cybersecurity Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#07111f;--panel:#0d1b2d;--panel2:#102238;--text:#e8f0fb;--muted:#9aacc2;--cyan:#54e4d0;--blue:#65a9ff;--line:rgba(157,190,225,.16);--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,rgba(35,105,130,.19),transparent 30%),var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:5;background:rgba(7,17,31,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.02em}.brand span{color:var(--cyan)}.navlinks{display:flex;gap:26px;color:var(--muted);font-size:.9rem}.navlinks a:hover,.textlink:hover{color:var(--cyan)}
+    .hero{padding:92px 0 78px;display:grid;grid-template-columns:1.25fr .75fr;gap:55px;align-items:center;min-height:590px}
+    .eyebrow,.mono{font-family:"DM Mono",monospace;color:var(--cyan);font-size:.82rem;letter-spacing:.08em;text-transform:uppercase}
+    h1{font-size:clamp(2.8rem,6vw,5.4rem);line-height:1.04;letter-spacing:-.06em;margin:18px 0}h1 em{font-style:normal;color:var(--cyan)}
+    .lead{max-width:650px;color:var(--muted);font-size:1.08rem}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+    .btn{padding:12px 18px;border:1px solid var(--line);border-radius:9px;font-weight:700;font-size:.92rem;display:inline-flex;gap:9px;align-items:center}.btn.primary{background:var(--cyan);color:#05201f;border-color:var(--cyan)}.btn:hover{transform:translateY(-2px)}
+    .portrait-wrap{justify-self:end;position:relative;width:min(330px,100%);aspect-ratio:1;border-radius:26px;padding:12px;background:linear-gradient(145deg,rgba(84,228,208,.45),rgba(101,169,255,.12));box-shadow:0 25px 90px rgba(0,0,0,.3)}
+    .portrait{height:100%;width:100%;border-radius:18px;background:linear-gradient(145deg,#142c42,#091522);display:grid;place-items:center;overflow:hidden;border:1px solid rgba(255,255,255,.08)}
+    .portrait img{width:100%;height:100%;object-fit:cover;display:none}.portrait .placeholder{text-align:center;padding:24px;color:var(--muted)}.placeholder strong{display:block;font-size:4.5rem;line-height:1;color:var(--cyan);letter-spacing:-.08em}.placeholder small{display:block;margin-top:14px}
+    section{padding:76px 0;border-top:1px solid var(--line)}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:30px}.section-head h2{font-size:2rem;letter-spacing:-.04em;margin:8px 0 0}.section-head p{color:var(--muted);max-width:480px;margin:0}
+    .about-grid,.project-grid,.skill-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.card{background:linear-gradient(145deg,rgba(16,34,56,.9),rgba(10,24,40,.9));border:1px solid var(--line);border-radius:14px;padding:24px}.card h3{margin:0 0 10px}.card p{margin:0;color:var(--muted)}.statline{display:flex;gap:12px;align-items:center;margin-top:18px;color:var(--muted);font-size:.9rem}.dot{width:7px;height:7px;background:var(--cyan);border-radius:50%}
+    .skill-grid{grid-template-columns:repeat(3,1fr)}.skill{padding:17px 18px;background:var(--panel);border:1px solid var(--line);border-radius:10px}.skill b{display:block}.skill span{color:var(--muted);font-size:.85rem}
+    .project-grid{grid-template-columns:repeat(2,1fr)}.project{display:flex;flex-direction:column;min-height:230px}.project .tag{font: .75rem "DM Mono",monospace;color:var(--cyan);text-transform:uppercase}.project h3{font-size:1.2rem;margin:14px 0 8px}.project p{flex:1}.project a{color:var(--cyan);font-weight:700;margin-top:18px}
+    .education{display:grid;grid-template-columns:180px 1fr;gap:24px;align-items:start}.year{font-family:"DM Mono",monospace;color:var(--cyan)}
+    .contact{display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap}.contact h2{font-size:2.1rem;letter-spacing:-.04em;margin:8px 0}.socials{display:flex;gap:12px;flex-wrap:wrap}
+    footer{padding:26px 0;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:760px){.navlinks{gap:12px;font-size:.78rem}.hero{grid-template-columns:1fr;padding:65px 0;gap:38px}.portrait-wrap{justify-self:start;width:230px}.about-grid,.project-grid{grid-template-columns:1fr}.skill-grid{grid-template-columns:repeat(2,1fr)}.section-head{display:block}.section-head p{margin-top:10px}.education{grid-template-columns:1fr;gap:6px}}
+    @media(max-width:430px){.navlinks a:nth-child(2),.navlinks a:nth-child(3){display:none}.wrap{width:min(var(--max),calc(100% - 30px))}.skill-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<header><nav class="wrap"><a class="brand" href="#home">AVI<span>.</span></a><div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav></header>
+<main id="home" class="wrap">
+  <div class="hero">
+    <div>
+      <div class="eyebrow">Cybersecurity • Student • Builder</div>
+      <h1>Hi, I'm Avi<br><em>Maurya.</em></h1>
+      <p class="lead">Computer Science Engineering student building practical skills in cybersecurity, ethical hacking and security operations. I enjoy learning how systems work, finding weaknesses responsibly and building tools that make systems safer.</p>
+      <div class="actions"><a class="btn primary" href="#projects">Explore my work ↗</a><a class="btn" href="#contact">Connect with me</a></div>
+      <div class="statline"><span class="dot"></span> Open to learning, collaboration and cybersecurity opportunities</div>
+    </div>
+    <div class="portrait-wrap"><div class="portrait"><img id="profilePhoto" src="assets/avi-photo.jpg" alt="Avi Maurya profile photo"><div class="placeholder" id="photoPlaceholder"><strong>AM</strong><small>Add your photo<br>at assets/avi-photo.jpg</small></div></div></div>
+  </div>
+</main>
+<section id="about"><div class="wrap"><div class="section-head"><div><div class="eyebrow">01 / About</div><h2>Curious mind. Security mindset.</h2></div><p>Focused on learning by building, documenting and practicing in authorized environments.</p></div>
+  <div class="about-grid">
+    <article class="card"><h3>My profile</h3><p>I'm a B.Tech Computer Science and Engineering student at Arya College of Engineering and IT (ACEIT), Jaipur, Rajasthan. My interests include blue-team security, SOC analysis, vulnerability assessment and penetration testing.</p></article>
+    <article class="card"><h3>What I'm working toward</h3><p>Developing strong foundations in networking, Linux, programming and web application security, with a long-term goal of contributing to cybersecurity operations and defense.</p></article>
+  </div>
+</div></section>
+<section id="education"><div class="wrap"><div class="section-head"><div><div class="eyebrow">02 / Education</div><h2>Academic background</h2></div></div>
+  <div class="card education"><div class="year">2025 — 2029</div><div><h3>B.Tech — Computer Science & Engineering</h3><p>Arya College of Engineering and IT (ACEIT), Jaipur, Rajasthan</p></div></div>
+</div></section>
+<section id="skills"><div class="wrap"><div class="section-head"><div><div class="eyebrow">03 / Skills</div><h2>Tools of my trade</h2></div><p>Skills and technologies I am learning and applying through coursework and hands-on projects.</p></div>
+  <div class="skill-grid">
+    <div class="skill"><b>Python</b><span>Programming & scripting</span></div><div class="skill"><b>C / C++ / Java</b><span>Programming fundamentals</span></div><div class="skill"><b>Linux</b><span>Command line & logs</span></div>
+    <div class="skill"><b>Networking</b><span>Protocols, ports & fundamentals</span></div><div class="skill"><b>Cybersecurity</b><span>Security concepts & monitoring</span></div><div class="skill"><b>Web security</b><span>Web application security basics</span></div>
+    <div class="skill"><b>Penetration testing</b><span>Authorized lab practice</span></div><div class="skill"><b>Flask & SQLite</b><span>Backend project development</span></div><div class="skill"><b>HTML / CSS / JavaScript</b><span>Web development</span></div>
+  </div>
+</div></section>
+<section id="projects"><div class="wrap"><div class="section-head"><div><div class="eyebrow">04 / Projects</div><h2>Things I've built</h2></div><p>Hands-on projects that connect programming with practical problem-solving.</p></div>
+  <div class="project-grid">
+    <article class="card project"><div class="tag">Python • Flask • SQLite • Linux</div><h3>Linux Log Analyzer</h3><p>A security monitoring dashboard that analyzes authentication logs, tracks failed and successful login events, and flags suspicious patterns such as brute-force attempts and password spraying.</p><a href="https://github.com/Avicoder10" target="_blank" rel="noopener">View GitHub profile ↗</a></article>
+    <article class="card project"><div class="tag">Arduino • Sensors • Embedded systems</div><h3>Driver Drowsiness Detection</h3><p>An Arduino-based prototype that monitors eye-blink activity and uses alerts and motor control to demonstrate a response to possible driver drowsiness.</p><a href="https://github.com/Avicoder10" target="_blank" rel="noopener">View GitHub profile ↗</a></article>
+  </div>
+</div></section>
+<section id="contact"><div class="wrap"><div class="contact"><div><div class="eyebrow">05 / Contact</div><h2>Let's connect and build safer systems.</h2><p style="color:var(--muted);margin:0">Find me on GitHub and LinkedIn.</p></div><div class="socials"><a class="btn primary" href="https://github.com/Avicoder10" target="_blank" rel="noopener">GitHub ↗</a><a class="btn" id="linkedinLink" href="#" target="_blank" rel="noopener">LinkedIn ↗</a></div></div></div></section>
+<footer><div class="wrap"><span>© <span id="year"></span> Avi Maurya. Built with purpose.</span><span>Learn • Build • Secure</span></div></footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const photo = document.getElementById('profilePhoto');
+  photo.onload = () => { photo.style.display='block'; document.getElementById('photoPlaceholder').style.display='none'; };
+  photo.onerror = () => { photo.style.display='none'; };
+  // Add your exact LinkedIn profile URL here before publishing.
+  const LINKEDIN_URL = 'https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/';
+  if (!LINKEDIN_URL.includes('YOUR-LINKEDIN-USERNAME')) document.getElementById('linkedinLink').href = LINKEDIN_URL;
+  else document.getElementById('linkedinLink').addEventListener('click', e => { e.preventDefault(); alert('Add your LinkedIn profile URL in index.html before publishing.'); });
+</script>
+</body></html>
